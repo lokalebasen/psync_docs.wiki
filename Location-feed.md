@@ -14,7 +14,7 @@ Below is an explanation of the attributes.
 A unique and never changing key that identifies the location, typically a uuid or a database autoincrementing id. We need it to reliably tell locations apart.
 
 ##### kind [string]
-The kind of location. Can be "office", "warehouse", "store" and "business_center". It's important to set this value correctly, as it affects where the location will show up on our website and it affects the kind of leads you'll receive. If it doesn't match any of these, we'll ignore it! :-(
+The type of location. Can be "office", "warehouse", "store" and "business_center". It's important to set this value correctly, as it affects where the location will show up on our website and it affects the kind of leads you'll receive. If it doesn't match any of these, we'll ignore it! :-(
 
 ##### title [string]
 The title for the presentation of the location. E.g. "Newly-renovated offices with a great ocean view"
