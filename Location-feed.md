@@ -74,28 +74,24 @@ If possible, please include the coordinates so we can display the location on ou
 ```
 For the technically minded amongst you, we expect the coordinates to be WGS 84 format.
 
-### yearly_rent_per_m2 [money interval object]
+##### yearly_rent_per_m2 [money interval object]
 The yearly rent per square meter of space. It should contain a "from" attribute and optionally a "to" attribute, both holding numeric values. The rent is assumed to be specified in official currency used on the site, e.g. DKK.
 
-### yearly_operational_cost_per_m2 [money interval object]
+##### yearly_operational_cost_per_m2 [money interval object]
 Self-explanatory. Same format as yearly_rent_per_m2.
 
-### yearly_heating_cost_per_m2 [money interval object]
+##### yearly_heating_cost_per_m2 [money interval object]
 Self-explanatory. Same format as yearly_rent_per_m2.
 
-### yearly_water_cost_per_m2 [money interval object]
+##### yearly_water_cost_per_m2 [money interval object]
 Self-explanatory. Same format as yearly_rent_per_m2.
 
-### yearly_electricity_cost_per_m2 [money interval object]
+##### yearly_electricity_cost_per_m2 [money interval object]
 Self-explanatory. Same format as yearly_rent_per_m2.
 
-### energy_rating [string]
+##### energy_rating [string]
 The energy rating of the location, it must be one of the following values: ["A", "B", "C", "D", "E", "F", "G"]
 
-## That's it!
+### That's it!
 
 Send us the URL of a JSON feed containing a list of your locations matching this specification, and we'll set up the rest!
-
-## Questions?
-
-Contact nb@lokalebasen.dk or call us at 70 20 08 14 and ask for Niels Buus.
