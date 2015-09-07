@@ -72,8 +72,8 @@ Don't worry about scaling, just provide us a sufficiently high resolution image 
 ##### floor_plans [array of strings]
 Same thing as with photos, except we won't display them anywhere other than the floor plan tab on the property page.
 
-##### prospectus_url [string]
-A url where we can download the prospectus. Like with images, we won't reload a prospectus once we've already downloaded it, but if you change the url, Psync will delete the old prospectus and download the new one.
+##### prospectuses [array of strings]
+Same thing as floor plans, with the additional constraints that we only provide the last one to the user, so for now there should only be one prospectus url in the array. In the future this could be subject to change. Prospectuses are made available to clients when they order information on the particular property.
 
 ##### coordinates [coordinates object]
 Read more about [[coordinates here|Coordinates object]].
