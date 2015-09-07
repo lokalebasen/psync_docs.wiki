@@ -41,18 +41,7 @@ An object describing how much space is available for rent, specified in squareme
 ### primary_contact [contact object]
 The primary contact for the location. If a client orders information about the location, these contact details will be shared with the client and an e-mail will be sent to the contact with information about the client.
 
-```json
-{
-  "name": "Anders Andersen",
-  "email": "anders@andersen.dk",
-  "phone": "12345678"
-}
-```
-
-#### Important
-Due to the internal structure of our system, contacts are stored as seperate entities with a uniqueness constraint on the e-mail address. Because of that you cannot have multiple contacts through out your list of locations with the same e-mail address. Psync will process the list of locations from top to bottom and will update the contact entity everytime a diff is detected. So if "salg@company.dk" appears on three different locations with three different names, the third and last occurence will decide the contact information.
-
-In our system, contact entities are also users of our provider backend (which is why we enforce a uniqueness constraint on e-mail). When creating new contacts, a default password is set, but it's possible to log in and change it. 
+The contact object is described on [[this wiki page|Contact object]].
 
 ## Optional attributes
 
