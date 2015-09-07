@@ -8,7 +8,7 @@ To see a full example of what we need, have a look at sample_data.json.
 
 Below is an explanation of the attributes.
 
-## Mandatory attributes
+### Mandatory attributes
 
 ##### id [string]
 A unique and never changing key that identifies the location, typically a uuid or a database autoincrementing id. We need it to reliably tell locations apart.
@@ -19,7 +19,7 @@ The kind of location. Can be "office", "warehouse", "store" and "business_center
 ##### title [string]
 The title for the presentation of the location. E.g. "Newly-renovated offices with a great ocean view"
 
-### description [string]
+##### description [string]
 The full description of the location. You may use HTML if you do it gracefully, but otherwise plain text with appropriate newlines will do just fine. We'll run it through a markdown processor either way to produce paragraph tags.
 
 ##### address_line_1 [string]
