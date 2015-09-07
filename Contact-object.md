@@ -9,7 +9,7 @@ The contact object is used by both location and property objects under the `prim
 ```
 
 #### Caution: Uniqueness constraint for e-mail attribute
-Due to the internal structure of our system, contacts are stored as separate entities with a uniqueness constraint on the e-mail address. Because of that it is not possible for info@example.com to appear under different names or phone numbers in our system. When processing your feed, we group contacts by email address and use the first record. So if foobar@example.com appears under one location with "Sales department" as name, but under another location(or property) with "Jane Doe" as name, both locations will be saved in our system with "Sales department" being the contact.
+Due to the internal structure of our system, contacts are stored as separate entities with a uniqueness constraint on the e-mail address. Because of that it is not possible for info@example.com to appear under different names or phone numbers in our system. When processing your feed, we group contacts by email address and use the first record. So if info@example.com appears under one location with "Sales department" as name, but under another location(or property) with "Jane Doe" as name, both locations will be saved in our system with "Sales department" being the contact.
 
 In our system, contact entities are also users of our provider backend (which is why we enforce a uniqueness constraint on e-mail for sign in purposes). Contacts are never deleted from our system, so if a contact is no longer listed in any of your locations and/or properties, the contact is still able to sign into the provider backend.
 
