@@ -4,7 +4,7 @@ The locations feed should contain an array of locations, matching our specificat
 - If existing locations change their attributes, they'll be updated in our database.
 - If locations are no longer present in the feed, they will be deactivated in our database.
 
-To see a full example of what we need, have a look at sample_data.json.
+To see a full example of what we need, have a look at sample feed in the samples directory of this wikis repository.
 
 Below is an explanation of the attributes.
 
