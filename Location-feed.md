@@ -1,8 +1,4 @@
-# Psync
-
-Psync makes integrating with Lokalebasen a breeze. As a dev, you have only one task: Provide a JSON feed that conforms to our specification and you are good to go. We'll read the feed once a day and do the work.
-
-The feed should contain an array of locations, matching our specification.
+The locations feed should contain an array of locations, matching our specification.
 
 - If new locations are found in the feed, they'll be created in our database and activated.
 - If existing locations change their attributes, they'll be updated in our database.
