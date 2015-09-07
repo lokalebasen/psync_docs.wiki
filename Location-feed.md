@@ -59,6 +59,8 @@ A url where we can download the prospectus. Like with images, we won't reload a 
 ##### facilities [array of strings]
 A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want to the list, the strings need manual approval from us before we'll display them. You can grab an up-to-date list of already approved facilities here: https://www.lokalebasen.dk/lease/api/facilities
 
+Keep in mind that this list shows facilities approved for use on the Danish site. If your feed is tailored for one of our other sites, the language and amount of pre-approved facilities will differ. The facilities MUST be provided in a localized humanly readable format for the target site. We do not offer any mapping service here.
+
 Please constrain yourself to less than 10 facilities. While you can add more, it might make your location page appear clunky.
 
 ##### coordinates [coordinates object]
@@ -87,7 +89,7 @@ Self-explanatory. Same format as yearly_rent_per_m2.
 Self-explanatory. Same format as yearly_rent_per_m2.
 
 ##### energy_rating [string]
-The energy rating of the location, it must be one of the following values: ["A", "B", "C", "D", "E", "F", "G"]
+The energy rating of the location, it must be one of the following values: `["A", "B", "C", "D", "E", "F", "G"]`
 
 ### That's it!
 
