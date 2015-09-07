@@ -57,9 +57,7 @@ Same thing as with photos, except we won't display them anywhere other than the 
 A url where we can download the prospectus. Like with images, we won't reload a prospectus once we've already downloaded it, but if you change the url, Psync will delete the old prospectus and download the new one.
 
 ##### facilities [array of strings]
-A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want to the list, the strings need manual approval from us before we'll display them. You can grab an up-to-date list of already approved facilities here:
-
-https://www.lokalebasen.dk/lease/api/facilities
+A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want to the list, the strings need manual approval from us before we'll display them. You can grab an up-to-date list of already approved facilities here: https://www.lokalebasen.dk/lease/api/facilities
 
 Please constrain yourself to less than 10 facilities. While you can add more, it might make your location page appear clunky.
 
@@ -68,6 +66,13 @@ Read more about [[coordinates here|Coordinates object]].
 
 ##### yearly_rent_per_m2 [money interval object]
 The yearly rent per square meter of space. It should contain a "from" attribute and optionally a "to" attribute, both holding numeric values. The rent is assumed to be specified in official currency used on the site, e.g. DKK.
+
+```json
+{
+  "from": 900,
+  "to": 1100
+}
+````
 
 ##### yearly_operational_cost_per_m2 [money interval object]
 Self-explanatory. Same format as yearly_rent_per_m2.
