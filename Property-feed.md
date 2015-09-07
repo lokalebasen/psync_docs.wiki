@@ -94,7 +94,7 @@ The energy rating of the property, it must be one of the following values: `["A"
 A url to the property on your own website. Depending your plan with Lokalebasen, the link may be included on the description page for your property on our website.
 
 ##### return_rate [numeric]
-The return rate - only relevant for investment properties. For a 5% return rate, the value should be `0.05`.
+The return rate - only relevant for investment properties. For a 5% return rate, the value should be `0.05`. If you omit the return_rate, we'll compute it based on the rental income, deposits and the price.
 
 ### That's it!
 
