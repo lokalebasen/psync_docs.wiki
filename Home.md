@@ -4,7 +4,7 @@ We offer [a full-blown API](http://docs.lokalebasen.dk) that allows you to do re
 
 With Psync, you have only one task: Provide one or two JSON feeds that conforms to our specification and you are good to go. We'll read the feed(s) once a day and do the rest of the work.
 
-The purpose of this wiki is to help you build the feeds that we'll keep your items updated in our system.
+The purpose of this wiki is to help you build the feeds that will keep your items updated in our system.
 
 Our system revolves around items for sale, from here on referred to as **properties** and items for rent, from here on referred to as **locations**.
 
