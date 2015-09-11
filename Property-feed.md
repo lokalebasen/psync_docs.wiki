@@ -4,7 +4,7 @@ The property feed should contain an array of properties, matching our specificat
 - If existing properties change their attributes, they'll be updated in our database.
 - If properties are no longer present in the feed, they will be deactivated in our database.
 
-To see a full example of what we need, have a look at sample feed in the samples directory of this wikis repository.
+To see a full example of what we need, have a look at [the feed samples](https://github.com/lokalebasen/psync_docs/tree/master/samples) in the samples directory of this wikis repository.
 
 Notice: As of this writing, Lokalebasen only offers a property section on the [Danish site](https://www.lokalebasen.dk/kob).
 
