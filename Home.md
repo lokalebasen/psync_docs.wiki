@@ -2,7 +2,7 @@ Psync is a service that Lokalebasen has developed for easily integrating with ou
 
 We offer [a full-blown API](http://docs.lokalebasen.dk) that allows you to do real-time updates of your items in our system with complete control, but we also offer Psync which is a middleware that sits between your system and our system. Psync can do the heavy-lifting of calling our API, by reading a feed from your system specifically tailored for Psync.
 
-With Psync, you have only one task: Provide, at a publicly accessible url, one or two JSON feeds that conforms to our specification and you are good to go. We'll read the feed(s) once a day and do the rest of the work.
+With Psync, you have only one task: Provide, at a publicly accessible url, one or two JSON feeds that conforms to our specification and you are good to go. We'll read (GET) the feed(s) once a day and do the rest of the work.
 
 The purpose of this wiki is to help you build the feeds that will keep your items updated in our system.
 
