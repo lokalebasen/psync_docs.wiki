@@ -54,7 +54,7 @@ Don't worry about scaling, just provide us a sufficiently high resolution image 
 Same thing as with photos, except we won't display them anywhere other than the floor plan tab on the location page.
 
 ##### prospectus_url [string]
-A url where we can download the prospectus. Like with images, we won't reload a prospectus once we've already downloaded it, but if you change the url, Psync will delete the old prospectus and download the new one.
+A url where we can download the prospectus. Like with images, we won't reload a prospectus once we've already downloaded it, but if you change the url, Psync will delete the old prospectus and download the new one. The resource **MUST** be a pdf-file. 
 
 ##### facilities [array of strings]
 A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want to the list, the strings need manual approval from us before we'll display them. You can grab an up-to-date list of already approved facilities here: https://www.lokalebasen.dk/lease/api/facilities
