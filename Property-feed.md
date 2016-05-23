@@ -15,17 +15,16 @@ Below is an explanation of the attributes.
 ##### id [string]
 A unique and never changing key that identifies the property, typically a uuid or a database auto-incrementing id. We need it to reliably tell properties apart.
 
-##### category [string]
-Should be either `investment`, `user` or `lot` and works as the first level of our two level grouping system. Lots are used for construction lots, user is for properties intended for occupation by the owner and investment is intended for properties intended for occupation by tenants paying a rent to the owner.
-
 ##### kind [string]
-The type of property. The permitted kinds depend on the specified category.
+The type of property and should be one of the following:
 
-| category | permitted kinds |
+| kind | description |
 | -------- | --------------- |
-| investment | housing, office, store and warehouse |
-| user | office, store and warehouse |
-| lot | commercial_lot and residential_lot |
+| housing | Known as "boligudlejning" or "boligejendomme" on our site - basically an apartment building |
+| office | A building primarily used for offices |
+| warehouse | A building primarily used for storage / industry |
+| store | A building primarily used for retail |
+| lot | A vacant piece of land intended for construction of buildings |
 
 ##### title [string]
 The title for the presentation of the property. E.g. "Brand new office complex with a spectacular ocean view"
@@ -73,7 +72,7 @@ Don't worry about scaling, just provide us a sufficiently high resolution image 
 Same thing as with photos, except we won't display them anywhere other than the floor plan tab on the property page.
 
 ##### prospectuses [array of strings]
-Same thing as floor plans, with the additional constraints that we only provide the last one to the user, so for now there should only be one prospectus url in the array. In the future this could be subject to change. Prospectuses are made available to clients when they order information on the particular property.
+Same thing as floor plans, with the additional constraints that we only provide the last one to the user, so for now there should only be one prospectus url in the array. In the future this could be subject to change. Prospectuses are made available to clients when they order information on the particular property. The file format **MUST* be PDF.
 
 ##### coordinates [coordinates object]
 Read more about [[coordinates here|Coordinates object]].
@@ -95,6 +94,10 @@ A url to the property on your own website. Depending your plan with Lokalebasen,
 
 ##### return_rate [numeric]
 The return rate - only relevant for investment properties. For a 5% return rate, the value should be `0.05`. If you omit the return_rate, we'll compute it based on the rental income, deposits and the price.
+
+#### General note about optional values
+
+If you don't have them, don't set them to empty strings or zero.
 
 ### That's it!
 
