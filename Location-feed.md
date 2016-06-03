@@ -91,6 +91,9 @@ Self-explanatory. Same format as yearly_rent_per_m2.
 ##### energy_rating [string]
 The energy rating of the location, it must be one of the following values: `["A", "B", "C", "D", "E", "F", "G"]`
 
+##### exempted_from_energy_rating [boolean]
+If the location is exempted from energy rating, you can set this attribute to true. This is useful for buildings that are protected/under conservation. That clients can then see why the energy rating is missing.
+
 ##### provider_website_link [string]
 A **direct url** to the location page on your website. If your terms with Lokalebasen covers it, this link will be shown on your location page alongside your contact details.
 
