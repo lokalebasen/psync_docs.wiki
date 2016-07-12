@@ -44,10 +44,10 @@ Here is an example of the event body:
       }
     }
 
-Lokalebasen has two types of enquiries: client enquiries (direct) and extra enquiries (indirect). In simple terms, when a client orders requests information on an office at Cozy Street 123 and we have a similar office available nearby, in addition to the requested office, we will attach information and contact details for that similar office in the e-mail that we send to the client. The requested location is referred to a `client` enquiry, while the similar office picked by our algorithm is referred to as an `extra` enquiry.
+Lokalebasen has two types of enquiries: client enquiries (direct) and extra enquiries (indirect). In simple terms, when a client orders requests information on an office at Cozy Street 123 and we have a similar office available nearby, in addition to the requested office, we will attach information and contact details for that similar office in the e-mail that we send to the client. `client` enquiries are created by the client, while `extra` enquiries are created by our matching algorithm.
 
 The `requested_location` refers to the location that the client requested.
 
 The `location` refers to the location associated with the enquiry.
 
-When the enquiry is a `client` enquiry, the `requested_location` and the `location` will be the same.
+When the enquiry is a `client` enquiry, the `requested_location` and the `location` will, inevitably, be the same.
