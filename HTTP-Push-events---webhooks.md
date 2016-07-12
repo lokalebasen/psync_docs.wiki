@@ -1,4 +1,4 @@
-In addition to pulling locations from your JSON feed, we also offer webhooks / HTTP push events.
+In addition to pulling locations from your JSON feed, we also offer HTTP push events / webhooks.
 
 Currently (July 2016), we support push events when clients request information on a location, but we may extend this in the future to support more events.
 
