@@ -2,7 +2,7 @@ In addition to pulling locations from your JSON feed, we also offer HTTP push ev
 
 Currently (July 2016), we support push events when clients request information on a location, but we may extend this in the future to support more events.
 
-In order to receive web hooks, you must supply a url to us. The following constraints apply:
+In order to receive push events, you must supply a url to us. The following constraints apply:
 
 - All events are delivered to the **same** url, we cannot generate the url dynamically and we cannot push to multiple url's.
 - When enabling push events, you will receive events for ALL of your active locations. If you don't want that, you must set up logic on your end to ignore irrelevant push events.
