@@ -5,6 +5,7 @@ Currently (July 2016), we support push events when clients request information o
 In order to receive web hooks, you must supply a url to us. The following constraints apply:
 
 - All events are delivered to the **same** url, we cannot generate the url dynamically and we cannot push to multiple url's.
+- When enabling push events, you will receive events for ALL of your active locations. If you don't want that, you must set up logic on your end to ignore irrelevant push events.
 - All events are pushed using HTTP(S)
 - The Content-Type is `application/json`
 - Unless we receive a succesful (2xx) status code from your server, we will take the liberty to retry.
