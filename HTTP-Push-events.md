@@ -9,7 +9,7 @@ In order to receive push events, you must supply a url to us. The following cons
 - All events are pushed using HTTP(S)
 - The Content-Type is `application/json`
 - Unless we receive a succesful (2xx) status code from your server, we will take the liberty to retry.
-- The frequency of retries is subject to change, but since we are currently (July 2016) using DelayedJob, we will try up to 20 times, using an exponential back-off algorithm.
+- The frequency of retries is subject to change, but in our current implementation (July 2016), we will try up to 20 times, using an exponential back-off algorithm.
 
 # Events
 
