@@ -7,7 +7,7 @@ In order to receive push events, you must supply a url to us. The following cons
 - All events are delivered to the **same** url, we cannot generate the url dynamically and we cannot push to multiple url's.
 - When enabling push events, you will receive events for ALL of your active locations. If you don't want that, you must set up logic on your end to ignore irrelevant push events.
 - All events are pushed using HTTP(S)
-- The Content-Type is `application/json`
+- The Content-Type is `application/json` and the HTTP verb is POST
 - Unless we receive a succesful (2xx) status code from your server, we will take the liberty to retry.
 - The frequency of retries is subject to change, but in our current implementation (July 2016), we will try up to 20 times, using an exponential back-off algorithm.
 
