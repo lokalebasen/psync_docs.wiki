@@ -14,7 +14,7 @@ Below is an explanation of the attributes.
 A unique and never changing key that identifies the location, typically a uuid or a database autoincrementing id. We need it to reliably tell locations apart.
 
 ##### kind [string]
-The type of location. Can be "office", "warehouse", "store", "business_center", "coworking" and "meeting_room". It's important to set this value correctly, as it affects where the location will show up on our website and it affects the kind of leads you'll receive. If it doesn't match any of these, we'll ignore it! :-(
+The type of location. Can be "office", "warehouse", "store", "business_center", "coworking", "meeting_room", "parking" and  "virtual_office". It's important to set this value correctly, as it affects where the location will show up on our website and it affects the kind of leads you'll receive. If it doesn't match any of these, we'll ignore it! :-(
 
 ##### title [string]
 The title for the presentation of the location. E.g. "Newly-renovated offices with a great ocean view"
@@ -29,7 +29,7 @@ The full street address, e.g. "Lærkevej 54, 2. th"
 The postal code for the location. You do not need to provide the city/district name - we resolve it automatically based on the postal code.
 
 ##### area [area interval object]
-An object describing how much space is available for rent, specified in squaremeters. The object should have a "from" attribute and optionally a "to" attribute, holding a numeric value. If it's possible to rent part of the advertised location, think of "to" as being the entire lease for rent and "from" as being the smallest available section for rent. If, however, it's not possible to rent part of the location, put the same value in both attributes.
+An object describing how much space is available for rent, specified in squaremeters. The object should have a "from" attribute and optionally a "to" attribute, holding a numeric value. If it's possible to rent part of the advertised location, think of "to" as being the entire lease for rent and "from" as being the smallest available section for rent. If, however, it's not possible to rent part of the location, put the same value in both attributes. This field is not mandatory if location **kind** is "virtual_office" or "parking".
 
 ```json
 {
@@ -42,6 +42,17 @@ An object describing how much space is available for rent, specified in squareme
 The primary contact for the location. If a client orders information about the location, these contact details will be shared with the client and an e-mail will be sent to the contact with information about the client.
 
 The contact object is described on [[this wiki page|Contact object]].
+
+##### parking_type [string]
+The type of parking, mandatory only if location **kind** is "parking". Can be "underground_parking", "outdoor_parking", "parking_house" and "garage".
+
+##### amount_of_spaces [amount of spaces interval object]
+An object describing how many parking lot spaces is available for rent, mandatory only if location **kind** is "parking". The object should have a "from" attribute and optionally a "to" attribute, holding a numeric value.
+
+
+##### monthly_rent_per_space [money interval object]
+The monthly rent per space used for location where **kind** is "parking" or "virtual_office". It mandatory a "from" for "virtual_office" kind attribute and optionally a "to" attribute for both kinds and both holding numeric values.
+
 
 ### Optional attributes
 
@@ -99,6 +110,12 @@ If the location is exempted from energy rating, you can set this attribute to tr
 
 ##### provider_website_link [string]
 A **direct url** to the location page on your website. If your terms with Lokalebasen covers it, this link will be shown on your location page alongside your contact details.
+
+##### parking_prices [string]
+The parking prices for location with "parking" **kind**. In this text field can be additional extended information about parking prices.
+
+##### parking_opening_hours [string]
+The parking prices for location with "parking" **kind**. In this text field can information about parking opening hours.
 
 ### That's it!
 
