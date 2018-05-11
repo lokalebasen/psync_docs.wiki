@@ -68,9 +68,7 @@ Same thing as with photos, except we won't display them anywhere other than the 
 A url where we can download the prospectus. Like with images, we won't reload a prospectus once we've already downloaded it, but if you change the url, Psync will delete the old prospectus and download the new one. The resource **MUST** be a pdf-file. 
 
 ##### facilities [array of strings]
-A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want to the list, the strings need manual approval from us before we'll display them. You can grab an up-to-date list of already approved facilities here: https://www.lokalebasen.dk/lease/api/facilities
-
-Keep in mind that this list shows facilities approved for use on the Danish site. If your feed is tailored for one of our other sites, the language and amount of pre-approved facilities will differ. The facilities MUST be provided in a localized humanly readable format for the target site. We do not offer any mapping service here.
+A list of facilities, features or distinguishing qualities that the location offers. While you can add anything you want from up-to-date list of already approved facilities here: https://www.lokalebasen.dk/lease/api/facilities
 
 Please constrain yourself to less than 10 facilities. While you can add more, it might make your location page appear clunky.
 
