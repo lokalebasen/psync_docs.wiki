@@ -115,6 +115,23 @@ The parking prices for location with "parking" **kind**. In this text field can 
 ##### parking_opening_hours [string]
 The parking prices for location with "parking" **kind**. In this text field can information about parking opening hours.
 
+##### workstations_count [workstations count interval object]
+Self-explanatory.
+```json
+{
+  "from": 1,
+  "to": 10
+}
+````
+##### workstation_cost_per_month [workstation cost per month interval object]
+Self-explanatory.
+```json
+{
+  "from": 1000,
+  "to": 5000
+}
+````
+
 ### That's it!
 
 Send us the URL of a JSON feed containing a list of your locations matching this specification, and we'll set up the rest!
